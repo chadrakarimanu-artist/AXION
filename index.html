@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AXION | Think Beyond. Learn Beyond.</title>
+<meta name="description" content="AXION is a smarter learning space for students and teachers.">
+<meta name="theme-color" content="#191A19">
+<style>
+:root{
+  --obsidian:#191A19;--graphite:#343631;--copper:#A66A45;
+  --sand:#D09B72;--ivory:#EAE4D9;--surface:#F7F5F0;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:clamp(1rem,2.5vw,1.125rem)/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--obsidian);background:var(--surface)}
+section,header,footer{padding:clamp(3rem,8vw,6rem) 1.25rem}
+.wrap{max-width:60rem;margin-inline:auto}
+
+/* DARK: hero */
+.hero{background:radial-gradient(50rem 30rem at 50% -10%,#A66A4533,transparent),var(--obsidian);color:var(--ivory);text-align:center;min-height:100svh;display:grid;place-content:center;gap:1.25rem;padding-top:max(3rem,env(safe-area-inset-top))}
+.logo{font-weight:800;letter-spacing:.3em;color:var(--sand)}
+.tag{color:var(--sand);font-size:.85rem;letter-spacing:.15em;text-transform:uppercase}
+h1{font-size:clamp(2.4rem,9vw,4.8rem);line-height:1.05;color:var(--ivory)}
+h1 em{font-style:normal;color:var(--copper)}
+.hero p{color:#EAE4D9bb;max-width:34rem;margin-inline:auto}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;margin-top:.5rem}
+.btn{padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--copper);color:var(--ivory);transition:transform .2s,background .2s}
+.btn.primary{background:var(--copper);color:var(--surface)}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);background:var(--sand);color:var(--obsidian);border-color:var(--sand)}
+
+/* LIGHT: features */
+.features{background:var(--surface)}
+.features h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+.card{background:var(--ivory);border-radius:1rem;padding:1.5rem;border-top:3px solid var(--copper)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--graphite)}
+
+/* DARK: footer */
+footer{background:var(--graphite);color:var(--ivory);text-align:center}
+footer .logo{display:block;margin-bottom:.5rem}
+footer small{color:var(--sand)}
+
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo">AXION</div>
+  <p class="tag">Think Beyond. Learn Beyond.</p>
+  <h1>Learning <em>without limits.</em></h1>
+  <p>A smarter learning space for students and teachers.</p>
+  <div class="cta">
+    <a class="btn primary" href="#features">I'm a student</a>
+    <a class="btn" href="#features">I'm a teacher</a>
+  </div>
+</header>
+
+<section class="features" id="features">
+  <div class="wrap">
+    <h2>Built for how you learn.</h2>
+    <div class="grid">
+      <article class="card"><h3>For students</h3><p>Learn at your own pace with tools that adapt to you.</p></article>
+      <article class="card"><h3>For teachers</h3><p>Teach smarter with less admin and more impact.</p></article>
+      <article class="card"><h3>Together</h3><p>One shared space where classes, ideas and progress connect.</p></article>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">AXION</span>
+  <small>Think Beyond. Learn Beyond.</small>
+</footer>
+
+</body>
+</html>
